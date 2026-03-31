@@ -1,0 +1,57 @@
+{
+	"catalogName": "NavaWeb Product Feed",
+	"updatedAt": "2026-03-31",
+	"products": [
+		{
+			"id": "nw-pwa-starter",
+			"category": "PWA Starter",
+			"name": "NavaWeb Launch PWA",
+			"sku": "NW-PWA-101",
+			"price": 14900,
+			"currency": "AFN",
+			"rating": 4.8,
+			"availability": "آماده تحویل",
+			"delivery": "2 روز کاری",
+			"description": "نسخه آماده انتشار برای کسب‌وکارهایی که به یک سایت سریع، نصب‌پذیر و قابل ارائه نیاز دارند.",
+			"features": [
+				"لندینگ‌پیج کامل با طراحی ریسپانسیو",
+				"دکمه نصب PWA و پشتیبانی آفلاین",
+				"ساختار آماده توسعه برای صفحات بعدی"
+			]
+		},
+		{
+			"id": "nw-commerce-pro",
+			"category": "Commerce Pro",
+			"name": "NavaWeb Product Showcase",
+			"sku": "NW-SHOW-220",
+			"price": 22900,
+			"currency": "AFN",
+			"rating": 4.9,
+			"availability": "ظرفیت محدود این هفته",
+			"delivery": "3 تا 4 روز کاری",
+			"description": "مناسب برای برندهایی که می‌خواهند چند محصول را با کارت‌های حرفه‌ای، مشخصات واضح و CTA قوی نمایش دهند.",
+			"features": [
+				"سکشن محصول داده‌محور",
+				"کارت‌های قیمت، موجودی و ویژگی‌ها",
+				"مناسب برای معرفی محصول یا کاتالوگ سبک"
+			]
+		},
+		{
+			"id": "nw-brand-suite",
+			"category": "Brand Suite",
+			"name": "NavaWeb Business Prime",
+			"sku": "NW-BRAND-330",
+			"price": 31800,
+			"currency": "AFN",
+			"rating": 5,
+			"availability": "قابل رزرو",
+			"delivery": "5 روز کاری",
+			"description": "برای تیم‌هایی که یک سایت حرفه‌ای با هویت بصری، سکشن محصول، ناوبری کامل و مسیر همکاری واضح می‌خواهند.",
+			"features": [
+				"طراحی کامل هدر، خدمات، محصولات و فوتر",
+				"بهینه برای موبایل، دسکتاپ و نصب به‌عنوان اپ",
+				"منبع داده مستقل برای مدیریت اطلاعات محصول"
+			]
+		}
+	]
+}
